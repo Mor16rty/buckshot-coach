@@ -1,0 +1,11 @@
+*.exe
+*.log
+*.pdb
+*.user
+*.suo
+.vs/
+obj/
+bin/
+tests/*.png
+check.txt
+panel.png
