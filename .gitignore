@@ -9,3 +9,4 @@ bin/
 tests/*.png
 check.txt
 panel.png
+*.zip
